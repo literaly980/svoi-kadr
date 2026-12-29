@@ -18,11 +18,18 @@ $('.widget').addEventListener('keydown', e => {
 });
 choices.forEach(button => button.addEventListener('click', () => {
   choices.forEach(other => other.setAttribute('aria-pressed',String(other === button)));
-  note.textContent = button.dataset.mode === 'MP3'
-    ? 'MP3 сохранит только звук. Микрофон не нужен.'
-    : 'MP4 сохранит видео вместе со звуком с начала ролика.';
+  if(button.dataset.mode==='MP3')note.textContent='MP3 сохранит только звук. Микрофон не нужен.';
+  else videoHint();
   hint.textContent = 'Пример без записи';
 }));
+const quality = $('#quality');
+function videoHint() {
+  note.textContent = quality.value === '0' ? 'MP4 со звуком в лучшем доступном качестве.' : 'MP4 со звуком до ' + quality.value + 'p.';
+}
+quality.addEventListener('change', () => {
+  choices.forEach(button => button.setAttribute('aria-pressed',String(button.dataset.mode === 'MP4')));
+  videoHint();
+});
 const copy = $('#copy-url');
 const statusEl = $('#copied');
 let reset;

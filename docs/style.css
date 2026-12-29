@@ -38,7 +38,9 @@ h1 svg{position:absolute;width:112%;height:24%;left:-4%;bottom:-.2em;z-index:-1}
 .small{margin-top:20px}
 .small b{margin-inline:4px}
 .demo{position:relative;min-width:0}
-.scene{position:relative;aspect-ratio:1.57;border-radius:25px;overflow:hidden;isolation:isolate;background:#f5bc80;box-shadow:0 20px 38px -22px #312c2370,0 2px 6px #1e1b1524;color:white;font:600 16px/1.32 "Segoe UI",Arial,sans-serif}
+.quality{display:flex;align-items:center;justify-content:space-between;font-size:15px;margin-top:8px;gap:4px}
+.quality select{font:600 15px "Segoe UI",sans-serif;border:1px solid #727479;color:#ffefb0;background:#303238;padding:6px;border-radius:8px;cursor:pointer;min-width:0}
+.scene{min-height:363px;position:relative;aspect-ratio:1.57;border-radius:25px;overflow:hidden;isolation:isolate;background:#f5bc80;box-shadow:0 20px 38px -22px #312c2370,0 2px 6px #1e1b1524;color:white;font:600 16px/1.32 "Segoe UI",Arial,sans-serif}
 .cover{position:absolute;width:100%;height:100%;object-fit:cover;z-index:-1}
 .toolbar{position:absolute;inset:auto 0 0;background:linear-gradient(transparent,#071a21ad);padding:48px 4% 3.2%}
 .scrub{background:#ffffff6b;height:4px;border-radius:6px;position:relative;margin-bottom:14px}
@@ -135,11 +137,12 @@ footer>a{font-weight:700;gap:5px;font-size:16px}
   .how{font-size:15px;gap:5px}
   .small,figcaption{font-size:13px}
   .small b{margin-inline:1px}
-  .scene{aspect-ratio:auto;height:clamp(300px,72vw,330px);border-radius:19px}
+  .quality,.quality select{font-size:14px}
+  .scene{aspect-ratio:auto;min-height:335px;height:clamp(335px,75vw,380px);border-radius:19px}
   .scene .cover{object-position:67% 50%}
   .widget{left:13px;top:13px}
   .trigger{width:36px;height:36px;border-radius:11px}
-  #panel{width:235px;padding:11px;font-size:15px}
+  #panel{width:249px;padding:11px;font-size:15px}
   #note{font-size:14px}
   .formats{margin:8px 0}
   .formats button{padding:7px 3px}
