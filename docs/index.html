@@ -4,8 +4,8 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#faf9f5">
-  <meta name="description" content="Свой кадр — бесплатное расширение для Chrome. Записывайте свои ролики с YouTube в MP4 или сохраняйте звук в MP3. ZIP и инструкция по установке.">
-  <meta property="og:title" content="Свой кадр — запись с YouTube в MP3 и MP4">
+  <meta name="description" content="Свой кадр — бесплатное расширение для Chrome. Сохраните свои ролики с YouTube в MP4 или MP3 без лимита по времени. ZIP и инструкция по установке.">
+  <meta property="og:title" content="Свой кадр — MP3 и MP4 с YouTube">
   <meta property="og:description" content="Маленькая кнопка прямо в плеере. Скачайте бесплатное расширение для Chrome на компьютере.">
   <meta property="og:image" content="https://literaly980.github.io/svoi-kadr/assets/share.png">
   <meta property="og:image:width" content="1200">
@@ -13,7 +13,7 @@
   <meta property="og:url" content="https://literaly980.github.io/svoi-kadr/">
   <meta property="og:type" content="website">
   <meta name="twitter:card" content="summary_large_image">
-  <title>Свой кадр — запись с YouTube в MP3 и MP4</title>
+  <title>Свой кадр — MP3 и MP4 с YouTube</title>
   <link rel="icon" type="image/png" href="assets/icon48.png">
   <link rel="preload" href="assets/manrope.ttf" as="font" type="font/ttf" crossorigin>
   <link rel="stylesheet" href="style.css">
@@ -38,12 +38,12 @@
       <div class="intro">
         <p class="eyebrow"><svg viewBox="0 0 32 32" width="24" height="24" aria-hidden="true"><path fill="#e84437" d="M16 1a15 15 0 0 1 13 7.5H16A7.5 7.5 0 0 0 9.5 20L3 8.5A15 15 0 0 1 16 1Z"/><path fill="#fabc05" d="M29 8.5A15 15 0 0 1 16 31l6.5-11.2A7.5 7.5 0 0 0 16 8.5Z"/><path fill="#34a853" d="M16 31A15 15 0 0 1 3 8.5l6.5 11.3a7.5 7.5 0 0 0 13 0Z"/><circle fill="#4285f4" r="6" cx="16" cy="16"/></svg>Расширение для Chrome</p>
         <h1 id="main-title">Сохрани видео<br>или только <span>звук<svg viewBox="0 0 180 19" preserveAspectRatio="none" aria-hidden="true"><path d="M3 12C38 1 126 -3 176 7Q181 10 174 14C121 8 41 13 6 18Q0 17 3 12Z" fill="#ffcf36"/></svg></span></h1>
-        <p class="lead">Записывай свои ролики с YouTube в MP4 или&nbsp;MP3 прямо в плеере. Запись идёт в&nbsp;реальном времени, до 15 минут.</p>
+        <p class="lead">Сохраняй свои ролики с YouTube в&nbsp;MP4 или&nbsp;MP3. Если плеер отдаёт файл, ждать конца видео не&nbsp;придётся.</p>
         <div class="actions">
-          <a class="cta download" href="https://github.com/literaly980/svoi-kadr/releases/download/v1.0.0/Friends-1.0.0.zip" download><svg class="icon"><use href="#down"/></svg>Скачать ZIP</a>
+          <a class="cta download" href="https://github.com/literaly980/svoi-kadr/releases/download/v1.1.0/Friends-1.1.0.zip" download><svg class="icon"><use href="#down"/></svg>Скачать ZIP</a>
           <a class="how" href="#install">Как установить <span aria-hidden="true">↓</span></a>
         </div>
-        <p class="small">Бесплатно <b>·</b> v1.0.0 <b>·</b> 146 КБ <b>·</b> Chrome 130+ на ПК</p>
+        <p class="small">Бесплатно <b>·</b> v1.1.0 <b>·</b> 354 КБ <b>·</b> Chrome 130+ на ПК</p>
       </div>
       <figure class="demo" aria-label="Пример меню расширения">
         <div class="scene">
@@ -54,9 +54,9 @@
           <div class="widget">
             <button type="button" class="trigger" aria-label="Показать или скрыть меню записи" aria-expanded="true" aria-controls="panel"><svg class="icon"><use href="#down"/></svg></button>
             <div id="panel">
-              <div class="row">Записать с начала <button type="button" class="close" aria-label="Закрыть меню">×</button></div>
+              <div class="row">Скачать <button type="button" class="close" aria-label="Закрыть меню">×</button></div>
               <div class="formats"><button type="button" data-mode="MP3" aria-pressed="false">MP3<small>Аудио</small></button><button type="button" data-mode="MP4" aria-pressed="false">MP4<small>Видео</small></button></div>
-              <div id="note" aria-live="polite">В реальном времени, до 15 минут. Только для разрешённых записей.</div>
+              <div id="note" aria-live="polite">Сначала ищем прямой файл. Запись включается отдельно.</div>
             </div>
           </div>
         </div>
@@ -67,24 +67,25 @@
       <div class="wrap">
         <h2 id="install-title">Как установить в Chrome</h2>
         <ol>
-          <li><h3>Распакуй архив</h3><p><a class="download" href="https://github.com/literaly980/svoi-kadr/releases/download/v1.0.0/Friends-1.0.0.zip" download>Скачай ZIP</a> на компьютер. Извлеки файлы в отдельную папку, где они останутся после установки.</p></li>
+          <li><h3>Распакуй архив</h3><p><a class="download" href="https://github.com/literaly980/svoi-kadr/releases/download/v1.1.0/Friends-1.1.0.zip" download>Скачай ZIP</a> на компьютер. Извлеки файлы в отдельную папку, где они останутся после установки.</p></li>
           <li><h3>Открой расширения</h3><p>Вставь этот адрес в новую вкладку Chrome и нажми Enter.</p>
             <button id="copy-url" type="button" aria-label="Скопировать адрес chrome://extensions/"><code>chrome://extensions/</code><svg class="icon"><use href="#copy"/></svg></button>
             <span id="copied" role="status"></span>
           </li>
           <li><h3>Подключи папку</h3><p>Включи «Режим разработчика». Нажми «Загрузить распакованное расширение» и выбери папку с файлом <code>manifest.json</code>.</p></li>
         </ol>
-        <div class="first"><span class="badge"><svg class="icon"><use href="#down"/></svg></span><p><strong>Теперь открой YouTube.</strong> Обнови вкладку и запусти свой ролик. Нажми стрелку в левом верхнем углу плеера и выбери MP3 или MP4. Дождись конца записи без перемотки.</p></div>
+        <div class="first"><span class="badge"><svg class="icon"><use href="#down"/></svg></span><p><strong>Теперь открой YouTube.</strong> Обнови вкладку и запусти свой ролик. Нажми стрелку в левом верхнем углу плеера и выбери MP3 или MP4. Оставь вкладку открытой до конца обработки.</p></div>
       </div>
     </section>
     <section class="wrap faq" id="faq" aria-labelledby="faq-title">
       <h2 id="faq-title">Частые вопросы</h2>
       <div>
-        <details><summary>Что можно записывать?</summary><p>Свои ролики и материалы, которые разрешено сохранять. Плеер начнёт с первой секунды. Для трёхминутного видео потребуется около трёх минут плюс обработка. Оставь вкладку открытой, сохрани обычную скорость и не перематывай.</p><p>Предел записи — 15 минут и 512 МБ. Для MP3 исходная звуковая дорожка должна занимать не больше 256 МБ. Прямые эфиры, реклама и защищённые видео не поддерживаются.</p></details>
-        <details><summary>Куда сохраняется файл?</summary><p>Нажми Ctrl + J в Chrome на Windows или открой меню браузера и выбери «Скачанные файлы». Если файл не появился, нажми «Сохранить файл» в меню записи на плеере.</p></details>
+        <details><summary>Всегда ли можно скачать сразу?</summary><p>Если YouTube предоставляет обычный MP4 или подходящие дорожки, расширение скачает их без просмотра целиком. Сборка MP4 и кодирование MP3 выполняются на компьютере. Время зависит от скорости сети, размера ролика и мощности устройства.</p><p>Иногда YouTube отдаёт только поток или требует вход. Для доступного ролика можно отдельно выбрать «Запись с начала». Тогда видео запустится с первой секунды в реальном времени. Не перематывай и не меняй скорость.</p></details>
+        <details><summary>Есть ли ограничение по времени?</summary><p>С версии 1.1.0 лимита по минутам нет. Для больших файлов нужны свободное место и память. При записи воспроизведения временный файл ограничен 8 ГБ. На прямое скачивание этот предел не распространяется.</p><p>Сохраняй только свои ролики и материалы, которые разрешено сохранять. Реклама, прямые эфиры и защищённые видео не поддерживаются.</p></details>
+        <details><summary>Куда сохраняется файл?</summary><p>Нажми Ctrl + J в Chrome на Windows или открой меню браузера и выбери «Скачанные файлы». Если файл не появился, нажми «Сохранить файл ещё раз» в меню записи на плеере.</p></details>
         <details><summary>Почему не появилась стрелка?</summary><p>Проверь, что используешь Chrome 130 или новее на компьютере. Открой <code>chrome://extensions/</code>, найди «Свой кадр» и проверь, что расширение включено и ему разрешён доступ к YouTube. Обнови страницу самого ролика.</p></details>
-        <details><summary>Нужен ли доступ к микрофону?</summary><p>Нет. Расширение берёт звук и видео из плеера. Оно работает только на страницах YouTube, обрабатывает запись на твоём устройстве и не отправляет файл на сервер.</p></details>
-        <details><summary>Как обновить или удалить расширение?</summary><p>Обновления устанавливаются вручную. Скачай новую версию из <a href="https://github.com/literaly980/svoi-kadr/releases">релизов GitHub</a>, замени содержимое той же папки и нажми кнопку перезагрузки на карточке расширения в <code>chrome://extensions/</code>. Обнови вкладку YouTube.</p><p>Для удаления нажми «Удалить» на карточке, затем можешь убрать папку с компьютера.</p></details>
+        <details><summary>Нужен ли доступ к микрофону?</summary><p>Нет. Расширение проверяет доступные ссылки на медиа в плеере и получает файл с видеосервера YouTube. Оно работает только на страницах YouTube, обрабатывает запись на твоём устройстве и не отправляет файл на сервер.</p></details>
+        <details><summary>Как обновить или удалить расширение?</summary><p>Если установлена версия 1.0.0, её нужно обновить вручную. Скачай новую версию из <a href="https://github.com/literaly980/svoi-kadr/releases">релизов GitHub</a>, замени содержимое той же папки и нажми кнопку перезагрузки на карточке расширения в <code>chrome://extensions/</code>. Обнови вкладку YouTube.</p><p>Для удаления нажми «Удалить» на карточке, затем можешь убрать папку с компьютера.</p></details>
       </div>
     </section>
   </main>
